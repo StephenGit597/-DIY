@@ -1,0 +1,451 @@
+Dependencies for Project 'STM32F103C6T6_fenglisu7', Target 'Target_1': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)()
+F (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)()
+F (..\STM32_User_files\ADC.c)(0x6A7C7D0B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/adc.o -MMD)
+I (..\STM32_User_files\ADC.h)(0x6A7C7D0E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\ADC.h)(0x6A7C7D0E)()
+F (..\STM32_User_files\DMA.c)(0x6B02B0DE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/dma.o -MMD)
+I (..\STM32_User_files\DMA.h)(0x6B0059EF)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+I (..\Module_codes\OLED.h)(0x6B11058B)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+I (..\STM32_User_files\I2C.h)(0x6B0059EF)
+F (..\STM32_User_files\DMA.h)(0x6B0059EF)()
+F (..\STM32_User_files\Flash.c)(0x6A73F0FD)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/flash.o -MMD)
+I (..\STM32_User_files\Flash.h)(0x6A73F0FD)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\Flash.h)(0x6A73F0FD)()
+F (..\STM32_User_files\GPIO.c)(0x6B053278)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/gpio.o -MMD)
+I (..\STM32_User_files\GPIO.h)(0x6B053278)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\GPIO.h)(0x6B053278)()
+F (..\STM32_User_files\I2C.c)(0x6B02A5D5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/i2c.o -MMD)
+I (..\STM32_User_files\I2C.h)(0x6B0059EF)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+I (..\STM32_User_files\DMA.h)(0x6B0059EF)
+I (..\Module_codes\OLED.h)(0x6B11058B)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+F (..\STM32_User_files\I2C.h)(0x6B0059EF)()
+F (..\STM32_User_files\NVIC.c)(0x6A83F225)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/nvic.o -MMD)
+I (..\STM32_User_files\NVIC.h)(0x6A83F225)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\NVIC.h)(0x6A83F225)()
+F (..\STM32_User_files\RCC.c)(0x6B052F37)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/rcc.o -MMD)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\RCC.h)(0x6B041C00)()
+F (..\STM32_User_files\SPI.c)(0x6A854BE7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/spi.o -MMD)
+I (..\STM32_User_files\SPI.h)(0x6A854BEA)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\SPI.h)(0x6A854BEA)()
+F (..\STM32_User_files\STM32F103C6T6_User.h)(0x6AFFB9A9)()
+F (..\STM32_User_files\Systick.c)(0x6B10FC2D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/systick.o -MMD)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\Systick.h)(0x6A848111)()
+F (..\STM32_User_files\TIM.c)(0x6B0441A5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/tim.o -MMD)
+I (..\STM32_User_files\TIM.h)(0x6B0440AC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+F (..\STM32_User_files\TIM.h)(0x6B0440AC)()
+F (..\STM32_User_files\UART.c)(0x6B0D7901)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/uart.o -MMD)
+I (..\STM32_User_files\UART.h)(0x6B0D7AF9)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\UART.h)(0x6B0D7AF9)()
+F (..\STM32_User_files\CRC.c)(0x6ACDE7B1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/crc.o -MMD)
+I (..\STM32_User_files\CRC.h)(0x6ACDE7B1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\STM32_User_files\CRC.h)(0x6ACDE7B1)()
+F (..\STM32F103_Start_up\startup_stm32f10x_ld.s)(0x6A72D8F8)(--target=arm-arm-none-eabi -mcpu=cortex-m3 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"STM32F10X_LD SETA 1"-o ./objects/startup_stm32f10x_ld.o)
+F (..\main_files\main.c)(0x6B110BF5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/main.o -MMD)
+I (..\STM32_User_files\STM32F103C6T6_User.h)(0x6AFFB9A9)
+I (..\STM32_User_files\GPIO.h)(0x6B053278)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+I (..\STM32_User_files\ADC.h)(0x6A7C7D0E)
+I (..\STM32_User_files\UART.h)(0x6B0D7AF9)
+I (..\STM32_User_files\NVIC.h)(0x6A83F225)
+I (..\STM32_User_files\TIM.h)(0x6B0440AC)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+I (..\STM32_User_files\Flash.h)(0x6A73F0FD)
+I (..\STM32_User_files\I2C.h)(0x6B0059EF)
+I (..\STM32_User_files\DMA.h)(0x6B0059EF)
+I (..\Module_codes\OLED.h)(0x6B11058B)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32_User_files\SPI.h)(0x6A854BEA)
+I (..\STM32_User_files\CRC.h)(0x6ACDE7B1)
+I (..\Module_codes\USART_APP.h)(0x6B110BF5)
+I (..\Module_codes\TIM1637.h)(0x6B110217)
+I (..\Module_codes\Key_App.h)(0x6B110755)
+I (..\Module_codes\LED_App.h)(0x6B10FFEE)
+F (..\Module_codes\OLED.c)(0x6B11058B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/oled.o -MMD)
+I (..\Module_codes\OLED.h)(0x6B11058B)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+I (..\STM32_User_files\I2C.h)(0x6B0059EF)
+I (..\STM32_User_files\DMA.h)(0x6B0059EF)
+F (..\Module_codes\OLED.h)(0x6B11058B)()
+F (..\Module_codes\TIM1637.c)(0x6B110217)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/tim1637.o -MMD)
+I (..\Module_codes\TIM1637.h)(0x6B110217)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+F (..\Module_codes\TIM1637.h)(0x6B110217)()
+F (..\Module_codes\USART_APP.c)(0x6B110BF5)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/usart_app.o -MMD)
+I (..\Module_codes\USART_APP.h)(0x6B110BF5)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+I (..\STM32_User_files\UART.h)(0x6B0D7AF9)
+I (..\STM32_User_files\CRC.h)(0x6ACDE7B1)
+F (..\Module_codes\USART_APP.h)(0x6B110BF5)()
+F (..\Module_codes\Key_App.c)(0x6B110755)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/key_app.o -MMD)
+I (..\Module_codes\Key_App.h)(0x6B110755)
+I (..\Module_codes\USART_APP.h)(0x6B110BF5)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+I (..\STM32_User_files\UART.h)(0x6B0D7AF9)
+I (..\STM32_User_files\CRC.h)(0x6ACDE7B1)
+I (..\Module_codes\OLED.h)(0x6B11058B)
+I (..\STM32_User_files\I2C.h)(0x6B0059EF)
+I (..\STM32_User_files\DMA.h)(0x6B0059EF)
+I (..\Module_codes\TIM1637.h)(0x6B110217)
+F (..\Module_codes\Key_App.h)(0x6B110755)()
+F (..\Module_codes\LED_App.c)(0x6B10FFEE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../STM32F103_Basic_Header_Files -I ../STM32_User_files -I ../STM32F103_Start_up -I ../Module_codes-IC:/Keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/2.4.1/Device/Include-D__UVISION_VERSION="543" -DSTM32F10X_LD-o ./objects/led_app.o -MMD)
+I (..\Module_codes\LED_App.h)(0x6B10FFEE)
+I (..\STM32_User_files\TIM.h)(0x6B0440AC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8T6.h)(0x6ACCF07A)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_NVIC.h)(0x6A0BDD40)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_DMA.h)(0x6A36AE6F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_watchdog.h)(0x6A0D8EEC)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_FLASH.h)(0x6A0F1F9D)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_BKP.h)(0x6A0DE274)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_CRC.h)(0x6A0DE0E6)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SysTick.h)(0x6A33A363)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_PWR.h)(0x6A0DDAE1)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RCC.h)(0x6A095C94)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_RTC.h)(0x6A0E9B31)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_GPIO.h)(0x6A69F553)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_AFIO.h)(0x6A0E909F)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_TIMx.h)(0x6B043247)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_USART.h)(0x6A115053)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_I2C.h)(0x6A0D602E)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_SPI.h)(0x6A7C402B)
+I (..\STM32F103_Basic_Header_Files\STM32F103C8_ADC.h)(0x6A6BF633)
+I (..\STM32_User_files\RCC.h)(0x6B041C00)
+I (..\STM32_User_files\Systick.h)(0x6A848111)
+I (..\STM32_User_files\I2C.h)(0x6B0059EF)
+I (..\STM32_User_files\DMA.h)(0x6B0059EF)
+I (..\Module_codes\OLED.h)(0x6B11058B)
+I (..\STM32_User_files\UART.h)(0x6B0D7AF9)
+I (..\Module_codes\TIM1637.h)(0x6B110217)
+F (..\Module_codes\LED_App.h)(0x6B10FFEE)()

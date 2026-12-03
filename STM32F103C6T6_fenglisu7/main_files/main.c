@@ -1,0 +1,101 @@
+#include"STM32F103C6T6_User.h"
+#include"USART_APP.h"
+#include"OLED.h"
+#include"TIM1637.h"
+#include"Key_App.h"
+#include"LED_App.h"
+
+/*
+代码千万条，规范第一条。
+编码不规范，测试两行泪。
+*/
+
+int main(void)
+{
+	//FLASH等待周期初始化与指令预取使能
+	FLASH_Wait_Latency_Init();
+	//时钟系统初始化
+	System_Clock_Init(9,AHB_PRE_1,APB1_PRE_2,APB2_PRE_1,ADC_PRE_6);
+	//外设时钟初始化
+	CRC_Clock_Init();
+	DMA_Clock_Init();
+	AFIO_CLock_Init();
+	GPIOA_Clock_Init();
+	GPIOB_Clock_Init();
+	TIM3_Clock_Init();
+	UART1_Clock_Init();
+	UART2_Clock_Init();
+	I2C_Clock_Init();
+	//中断初始化
+	Set_Generall_interrput_priority();//默认设置2抢占优先级 2子优先级
+	//系统定时器与时钟戳初始化
+	Systick_Init_For_1ms_Interrupt();
+	//外设引脚初始化
+	TIM2_Pin_Partial_Remap();
+	GPIOA_Pin_9_10_Init_For_UART1();
+	GPIOA_Pin_2_3_Init_For_UART2();
+	GPIOB_Pin_6_7_Init_For_I2C1();
+	GPIOB_Pin_10_11_Init_For_Tim2();
+	GPIOA_Pin_6_7_GPIOB_Pin_0_1_Init_For_Tim3();
+	GPIOB_Pin_12_13_14_15_Init_For_Key();
+	GPIOB_Pin_8_9_Init_For_TIM1637();
+	//外设初始化
+	TIM3_Init_For_Led(LED_Feq_PSC,LED_Target_Period_Num);
+	UART1_Init();
+	UART2_Init();
+	I2C1_Master_Init(100);
+	DMA1_Channel6_Init_For_I2C1();
+	//首先关闭所有的I2C拓展坞通道
+	TCA9548_Close_All(PCA9548_i2c_address);
+	//屏幕初始化
+	SSD1306_Init(1);//屏幕1
+	SSD1306_Init(2);//屏幕2
+	SSD1306_Init(3);//屏幕3
+	//初始化清除屏幕显示缓存
+	SSD1306_Clear_Buffer(1);
+	SSD1306_Clear_Buffer(2);
+	SSD1306_Clear_Buffer(3);
+	//TIM1637初始化
+	TIM1637_Init();
+	while(1)
+	{
+		//检测按键
+		key_App_Function();
+		//八路巡线模块
+		//检查是不是第一次上电
+		Ask_Eight_Line_Dector_Function();
+		//处理串口接收数据(八路巡线模块)
+		USART2_APP();
+		//检查UART2是的错误超限
+		Check_UART2_Function();
+		//与另外一个主机交互
+		//如果还有没有和主机握手
+		Slaver_Send_Handshake();
+		//处理串口2接收到的数据
+		USART1_App();
+		//从机定时回应主机
+		Slaver_send_I_Am_Fine_To_Master();
+		//检验串口1回应超时
+		Check_Master_I_Am_Fine_Is_Timeout();
+		//检查UART1是否错误超限
+		Check_UART1_Function();
+		//刷新屏幕 （I2C可用 且 没有出现故障）
+		SSD1306_Refresh();
+		//检查I2C的错误是否超过阈值，如果超过I2C1将自动重启三次，如果再次错误超过阈值将亮起故障灯提示用户手动处理
+		Check_Hardware_I2C_Funtion();
+		//数码管
+		//更新显示内容
+		TIM1637_Refresh();
+		//检查模拟I2C的错误是否超过阈值，如果超过模拟I2C1将自动重启三次，如果再次错误超过阈值将亮起故障灯提示用户手动处理
+		Check_GPIO_Analog_I2C_Funtion();
+		//警示灯与蜂鸣器
+		//LED1 PA6 TIM3 CH1
+		LED1_App_Funtion();
+		//LED2 PA7 TIM3 CH2
+		LED2_App_Funtion();
+		//LED3 PB0 TIM3 CH3
+		LED3_App_Funtion();
+		//LED4 PB1 TIM3 CH4
+		LED4_App_Funtion();
+	}
+}

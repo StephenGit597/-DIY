@@ -1,0 +1,179 @@
+#include"RCC.h"
+//实际初始化 时钟配置
+uint8_t AHB_Clock=0;
+uint8_t APB1_Clock=0;
+uint8_t APB2_Clock=0;
+
+void System_Clock_Init(uint8_t PLLMUL,uint16_t AHB_PRE,uint8_t APB1_PRE,uint8_t APB2_PRE,uint8_t ADC_PRE)
+{
+	uint8_t PLL_MUL_Temp;
+	uint8_t AHB_PRE_Temp;
+	uint8_t APB1_PRE_Temp;
+	uint8_t APB2_PRE_Temp;
+	uint8_t ADC_PRE_Temp;
+	//计算PLL分频寄存器填入值
+	if(PLLMUL<PLL_MUL_Min)
+	{
+		PLLMUL=PLL_MUL_Min;
+	}
+	if(PLLMUL>PLL_MUL_Max)
+	{
+		PLLMUL=PLL_MUL_Max;
+	}
+	PLL_MUL_Temp=PLLMUL-2;
+	//计算AHB分频寄存器填入值
+	if(AHB_PRE>AHB_PER_Max)
+	{
+		//填入超限，默认最大值
+		AHB_PRE=AHB_PER_Max;
+	}
+	else
+	{
+		if(AHB_PRE==AHB_PRE_1)
+		{
+			AHB_PRE_Temp=0;
+		}
+		else if(AHB_PRE>AHB_PRE_16)
+		{
+			AHB_PRE_Temp=7+(uint8_t)(log(AHB_PRE)/log(2));
+		}
+		else
+		{
+			AHB_PRE_Temp=6+(uint8_t)(log(AHB_PRE)/log(2));
+		}
+	}
+	//计算APB1分频填入值
+	if(APB1_PRE>APB1_PRE_Max)
+	{
+		//填入超限，默认最大值
+		APB1_PRE=APB1_PRE_Max;
+	}
+	else
+	{
+		if(APB1_PRE==APB1_PRE_1)
+		{
+			APB1_PRE_Temp=0;
+		}
+		else
+		{
+			APB1_PRE_Temp=3+(uint8_t)(log(APB1_PRE)/log(2));
+		}
+	}
+	//计算APB2分频填入值
+	if(APB2_PRE>APB2_PRE_Max)
+	{
+		//填入超限，默认最大值
+		APB2_PRE=APB2_PRE_Max;
+	}
+	else
+	{
+		if(APB2_PRE==APB2_PRE_1)
+		{
+			APB2_PRE_Temp=0;
+		}
+		else
+		{
+			APB2_PRE_Temp=3+(uint8_t)(log(APB2_PRE)/log(2));
+		}
+	}
+	//计算ADC分频填入值
+	if(ADC_PRE>ADC_PRE_Max)
+	{
+		//填入超限，默认最大值
+		ADC_PRE=ADC_PRE_Max;
+	}
+	else
+	{
+		ADC_PRE_Temp=(ADC_PRE/2)-1;
+	}
+	//给软件计算实际时钟值
+	AHB_Clock=HSE_Clock_Feq*PLLMUL/AHB_PRE;
+	APB1_Clock=HSE_Clock_Feq*PLLMUL/APB1_PRE;
+	APB2_Clock=HSE_Clock_Feq*PLLMUL/APB2_PRE;
+	//HSI HSE配置
+	RCC->RCC_CR=(RCC->RCC_CR&0xFFFFFFFE)|RCC_CR_Config_CR_HSION;
+	RCC->RCC_CR=(RCC->RCC_CR&0xFFFEFFFF)|RCC_CR_Config_CR_HSEON;
+	while(((RCC->RCC_CR&RCC_CR_Flag_CR_HSIRDY)==0)&&((RCC->RCC_CR&RCC_CR_Flag_CR_HSERDY)==0));
+	//PLL配置
+	RCC->RCC_CFGR=(RCC->RCC_CFGR&0xFFFEFFFF)|RCC_CFGR_Config_PLLSRC_HSE;
+	RCC->RCC_CFGR=(RCC->RCC_CFGR&0xFFFDFFFF)|RCC_CFGR_Config_PLLXTPRE_HSE;
+	RCC->RCC_CFGR=(RCC->RCC_CFGR&0xFFC3FFFF)|((PLL_MUL_Temp&0x0F)<<18);
+	RCC->RCC_CR=(RCC->RCC_CR&0xFEFFFFFF)|RCC_CR_Config_CR_PLLON;
+	while((RCC->RCC_CR&RCC_CR_Flag_CR_PLLRDY)==0);
+	//AHB APB1 APB2 ADC分频设置
+	RCC->RCC_CFGR=(RCC->RCC_CFGR&0xFFFFFF0F)|((AHB_PRE_Temp&0x0F)<<4);
+	RCC->RCC_CFGR=(RCC->RCC_CFGR&0xFFFFF8FF)|((APB1_PRE_Temp&0x07)<<8);
+	RCC->RCC_CFGR=(RCC->RCC_CFGR&0xFFFFC7FF)|((APB2_PRE_Temp&0x07)<<11);
+	RCC->RCC_CFGR=(RCC->RCC_CFGR&0xFFFF3FFF)|((ADC_PRE_Temp&0x03)<<14);
+	//切换系统时钟源
+	RCC->RCC_CFGR=(RCC->RCC_CFGR&0xFFFFFFFC)|RCC_CFGR_Config_Sysclk_PLL;
+	while((RCC->RCC_CFGR&RCC_CFGR_Flag_Sysclk_PLL)==0);
+}
+
+//AHB外设时钟初始化
+//DMA
+void DMA_Clock_Init(void)
+{
+	RCC->RCC_AHBENR=(RCC->RCC_AHBENR&0xFFFFFFFE)|RCC_AHBENR_Config_DMA1EN;
+}
+//CRC
+void CRC_Clock_Init(void)
+{
+	RCC->RCC_AHBENR=(RCC->RCC_AHBENR&0xFFFFFFBF)|RCC_AHBENR_Config_CRCEN;
+}
+
+//GPIO时钟初始化
+void GPIOA_Clock_Init(void)
+{
+	RCC->RCC_APB2ENR=(RCC->RCC_APB2ENR&0xFFFFFFFB)|RCC_APB2ENR_Config_GPIOA_EN;
+	RCC->RCC_APB2RSTR=(RCC->RCC_APB2RSTR&0xFFFFFFFB)|RCC_APB2RSTR_Config_GPIOA_RESET;
+	RCC->RCC_APB2RSTR=(RCC->RCC_APB2RSTR&0xFFFFFFFB);
+}
+
+void GPIOB_Clock_Init(void)
+{
+	RCC->RCC_APB2ENR=(RCC->RCC_APB2ENR&0xFFFFFFF7)|RCC_APB2ENR_Config_GPIOB_EN;
+	RCC->RCC_APB2RSTR=(RCC->RCC_APB2RSTR&0xFFFFFFF7)|RCC_APB2RSTR_Config_GPIOB_RESET;
+	RCC->RCC_APB2RSTR=(RCC->RCC_APB2RSTR&0xFFFFFFF7);
+}
+
+//引脚重隐射时钟初始化
+void AFIO_CLock_Init(void)
+{
+	RCC->RCC_APB2ENR=(RCC->RCC_APB2ENR&0xFFFFFFFE)|RCC_APB2ENR_Config_AFIO_EN;
+	RCC->RCC_APB2RSTR=(RCC->RCC_APB2RSTR&0xFFFFFFFE)|RCC_APB2RSTR_Config_AFIO_RESTE;
+	RCC->RCC_APB2RSTR=(RCC->RCC_APB2RSTR&0xFFFFFFFE);
+}
+
+//定时器时钟初始化
+void TIM3_Clock_Init(void)
+{
+	RCC->RCC_APB1ENR=(RCC->RCC_APB1ENR&0xFFFFFFFD)|RCC_APB1ENR_Config_TIM3_EN;
+	RCC->RCC_APB1RSTR=(RCC->RCC_APB1RSTR&0xFFFFFFFD)|RCC_APB1RSTR_Config_TIM3_RESTE;
+	RCC->RCC_APB1RSTR=(RCC->RCC_APB1RSTR&0xFFFFFFFD);
+}
+
+//通讯接口
+//I2C时钟初始化
+void I2C_Clock_Init(void)
+{
+	RCC->RCC_APB1ENR=(RCC->RCC_APB1ENR&0xFFDFFFFF)|RCC_APB1ENR_Config_I2C1_EN;
+	RCC->RCC_APB1RSTR=(RCC->RCC_APB1RSTR&0xFFDFFFFF)|RCC_APB1RSTR_Config_I2C1_RESTE;
+	RCC->RCC_APB1RSTR=(RCC->RCC_APB1RSTR&0xFFDFFFFF);
+}
+
+//串口1时钟初始化
+void UART1_Clock_Init(void)
+{
+	RCC->RCC_APB2ENR=(RCC->RCC_APB2ENR&0xFFFFBFFF)|RCC_APB2ENR_Config_USART1_EN;
+	RCC->RCC_APB2RSTR=(RCC->RCC_APB2RSTR&0xFFFFBFFF)|RCC_APB2RSTR_Config_USART1_RESET;
+	RCC->RCC_APB2RSTR=(RCC->RCC_APB2RSTR&0xFFFFBFFF);
+}
+
+//串口2时钟初始化
+void UART2_Clock_Init(void)
+{
+	RCC->RCC_APB1ENR=(RCC->RCC_APB1ENR&0xFFFDFFFF)|RCC_APB1ENR_Config_USART2_EN;
+	RCC->RCC_APB1RSTR=(RCC->RCC_APB1RSTR&0xFFFDFFFF)|RCC_APB1RSTR_Config_USART2_RESTE;
+	RCC->RCC_APB1RSTR=(RCC->RCC_APB1RSTR&0xFFFDFFFF);
+}
